@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tulip Garden · 郁金香的花园</title>
+<meta name="description" content="一座会呼吸的郁金香花园：花语、雨天与甜点的小小收藏。" />
+<meta name="theme-color" content="#1a1026" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B7%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<div class="glow glow-a" aria-hidden="true"></div>
+<div class="glow glow-b" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="brand-dot"></span>Tulip&nbsp;Garden</a>
+  <nav class="nav-links">
+    <a href="#flowers">花语</a>
+    <a href="#rain">雨天</a>
+    <a href="#sweets">甜点</a>
+    <a href="#letter">留言</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow reveal">a small garden, kept quietly</p>
+    <h1 class="reveal">
+      把春天<span class="grad">留在这里</span>
+    </h1>
+    <p class="lede reveal">
+      一间不着急的花园。有风、有雨、有一点甜，<br class="hide-sm" />
+      还有一株嘴硬心软的郁金香。
+    </p>
+    <div class="hero-actions reveal">
+      <a class="btn btn-primary" href="#flowers">逛一逛花园</a>
+      <a class="btn btn-ghost" href="#letter">留句话</a>
+    </div>
+
+    <div class="stage reveal" aria-hidden="true">
+      <svg class="tulips" viewBox="0 0 420 300" role="img" aria-label="三株郁金香插画">
+        <defs>
+          <linearGradient id="p1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff9ec4" /><stop offset="1" stop-color="#e8568f" />
+          </linearGradient>
+          <linearGradient id="p2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffd6a5" /><stop offset="1" stop-color="#f79d65" />
+          </linearGradient>
+          <linearGradient id="p3" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#d3b6ff" /><stop offset="1" stop-color="#9a6cf0" />
+          </linearGradient>
+          <linearGradient id="leaf" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0" stop-color="#2f7a5f" /><stop offset="1" stop-color="#69c99a" />
+          </linearGradient>
+        </defs>
+        <ellipse cx="210" cy="272" rx="150" ry="18" fill="#000" opacity=".28" />
+        <g class="sway sway-1">
+          <path d="M150 268 C146 220 152 190 156 156" stroke="url(#leaf)" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M152 232 C120 224 104 200 108 178 C136 182 152 204 152 232 Z" fill="url(#leaf)" opacity=".9"/>
+          <path d="M156 156 C136 156 126 132 130 112 C136 96 146 90 156 92 C150 108 152 136 156 156 Z" fill="url(#p1)"/>
+          <path d="M156 156 C176 156 186 132 182 112 C176 96 166 90 156 92 C162 108 160 136 156 156 Z" fill="url(#p1)" opacity=".85"/>
+          <path d="M148 118 C148 100 152 92 156 88 C160 92 164 100 164 118 Z" fill="#fff" opacity=".35"/>
+        </g>
+        <g class="sway sway-2">
+          <path d="M212 270 C212 214 208 176 210 128" stroke="url(#leaf)" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M210 226 C242 216 258 192 254 168 C226 172 210 196 210 226 Z" fill="url(#leaf)" opacity=".9"/>
+          <path d="M210 128 C186 128 174 100 179 78 C186 60 198 54 210 56 C203 74 206 106 210 128 Z" fill="url(#p2)"/>
+          <path d="M210 128 C234 128 246 100 241 78 C234 60 222 54 210 56 C217 74 214 106 210 128 Z" fill="url(#p2)" opacity=".85"/>
+          <path d="M200 86 C200 66 205 58 210 52 C215 58 220 66 220 86 Z" fill="#fff" opacity=".38"/>
+        </g>
+        <g class="sway sway-3">
+          <path d="M272 268 C276 222 270 190 266 158" stroke="url(#leaf)" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M270 234 C302 226 316 202 312 180 C286 184 270 208 270 234 Z" fill="url(#leaf)" opacity=".9"/>
+          <path d="M266 158 C246 158 236 134 240 114 C246 98 256 92 266 94 C260 110 262 138 266 158 Z" fill="url(#p3)"/>
+          <path d="M266 158 C286 158 296 134 292 114 C286 98 276 92 266 94 C272 110 270 138 266 158 Z" fill="url(#p3)" opacity=".85"/>
+          <path d="M258 120 C258 102 262 94 266 90 C270 94 274 102 274 120 Z" fill="#fff" opacity=".35"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section id="flowers" class="section">
+    <div class="section-head reveal">
+      <h2>花语收藏</h2>
+      <p>每株都有自己的脾气，选中了才开。</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal" tabindex="0">
+        <div class="card-icon" style="--tint:#ff9ec4">🌷</div>
+        <h3>粉郁金香</h3>
+        <p>喜欢不直说，但会记得你随口提过的小事。</p>
+        <span class="tag">嘴硬心软</span>
+      </article>
+      <article class="card reveal" tabindex="0">
+        <div class="card-icon" style="--tint:#ffd6a5">🍰</div>
+        <h3>雨天与甜点</h3>
+        <p>雨声是背景音，奶油是正事。适合待一整个下午。</p>
+        <span class="tag">慢一点</span>
+      </article>
+      <article class="card reveal" tabindex="0">
+        <div class="card-icon" style="--tint:#d3b6ff">🌙</div>
+        <h3>夜里的花园</h3>
+        <p>睡不着的时候，这里总留着一盏灯和半个座位。</p>
+        <span class="tag">留个位置</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="rain" class="section split">
+    <div class="split-text reveal">
+      <h2>雨天限定</h2>
+      <p>
+        窗外下雨的时候，花园会自动切换成柔软模式。<br />
+        玻璃上滑落的水珠、热茶的热气，和一句“别急着走”。
+      </p>
+      <ul class="list">
+        <li><span>01</span> 雨声白噪音，循环到雨停</li>
+        <li><span>02</span> 一杯热可可，糖放两勺</li>
+        <li><span>03</span> 一条不催你回的消息</li>
+      </ul>
+    </div>
+    <div class="rain-card reveal" aria-hidden="true">
+      <div class="rain-lines"></div>
+      <div class="rain-quote">“下雨天，话可以少一点，<br />待得久一点。”</div>
+    </div>
+  </section>
+
+  <section id="sweets" class="section">
+    <div class="section-head reveal">
+      <h2>甜点清单</h2>
+      <p>点一下，记在花园的小账本上。</p>
+    </div>
+    <div class="menu">
+      <button class="menu-item reveal" data-name="草莓奶油蛋糕"><span>草莓奶油蛋糕</span><em>¥38</em></button>
+      <button class="menu-item reveal" data-name="柠檬塔"><span>柠檬塔</span><em>¥26</em></button>
+      <button class="menu-item reveal" data-name="抹茶巴斯克"><span>抹茶巴斯克</span><em>¥32</em></button>
+      <button class="menu-item reveal" data-name="热可可"><span>热可可</span><em>¥18</em></button>
+    </div>
+    <p class="menu-note" id="menuNote">还没点单呢。</p>
+  </section>
+
+  <section id="letter" class="section letter">
+    <div class="letter-box reveal">
+      <h2>给花园留句话</h2>
+      <p class="lede-sm">写什么都行，存在你自己的浏览器里，不会被别人看见。</p>
+      <form id="noteForm" class="note-form">
+        <input id="noteInput" type="text" maxlength="80" placeholder="今天想说的话……" autocomplete="off" />
+        <button class="btn btn-primary" type="submit">收下</button>
+      </form>
+      <ul class="notes" id="notes"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>Tulip Garden · 一座慢慢长大的小花园</p>
+  <p class="footer-dim">Made with petals, rain and a little sugar.</p>
+</footer>
+
+<script src="./main.js"></script>
+</body>
+</html>
